@@ -1,0 +1,1161 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2035pt" height="1869pt" viewBox="0.00 0.00 2035.00 1869.00">
+<g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(21.6 1846.9)">
+<title>InsuranceER</title>
+<polygon fill="white" stroke="none" points="-21.6,21.6 -21.6,-1846.9 2013.69,-1846.9 2013.69,21.6 -21.6,21.6"/>
+<text xml:space="preserve" text-anchor="middle" x="996.05" y="-1801.5" font-family="Arial" font-size="22.00">Simplified Enterprise Data Model</text>
+<text xml:space="preserve" text-anchor="middle" x="996.05" y="-1775.1" font-family="Arial" font-size="22.00">Project Part I - Chen ER Diagram</text>
+<!-- Account&#45;&#45;R_Billing -->
+<g id="edge1" class="edge">
+<title>Account--R_Billing</title>
+<path fill="none" stroke="#667085" d="M942.56,-775.11C964.21,-800.72 1002.8,-846.33 1022.53,-869.66"/>
+<text xml:space="preserve" text-anchor="middle" x="980.01" y="-825.94" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- Account&#45;&#45;R_AccountRelated -->
+<g id="edge3" class="edge">
+<title>Account:n--R_AccountRelated</title>
+<path fill="none" stroke="#667085" d="M926.84,-774.53C926.84,-774.53 889.74,-707.91 870.75,-673.81"/>
+<text xml:space="preserve" text-anchor="middle" x="884.91" y="-739.66" font-family="Arial" font-size="9.00">N (source)</text>
+</g>
+<!-- Account&#45;&#45;R_AccountAdmin -->
+<g id="edge5" class="edge">
+<title>Account--R_AccountAdmin</title>
+<path fill="none" stroke="#667085" d="M899.36,-750.85C869.16,-744.6 820.3,-734.5 785.29,-727.25"/>
+<text xml:space="preserve" text-anchor="middle" x="840.88" y="-742.13" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- Account&#45;&#45;R_AccountMember -->
+<g id="edge7" class="edge">
+<title>Account--R_AccountMember</title>
+<path fill="none" stroke="#667085" d="M920.44,-775.03C906.03,-816.69 871.1,-917.61 855.89,-961.56"/>
+<text xml:space="preserve" text-anchor="middle" x="885.96" y="-870.14" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Account&#45;&#45;R_AccountAlias -->
+<g id="edge11" class="edge">
+<title>Account--R_AccountAlias</title>
+<path fill="none" stroke="#667085" d="M924.01,-738.22C920.72,-717.16 915.12,-681.57 910.03,-651.01 904.44,-617.48 891.06,-609.14 896.91,-575.65 903.66,-537.03 930.59,-498.82 947.72,-477.71"/>
+<text xml:space="preserve" text-anchor="middle" x="899.02" y="-622.95" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Account&#45;&#45;R_AccountManager -->
+<g id="edge13" class="edge">
+<title>Account--R_AccountManager</title>
+<path fill="none" stroke="#667085" d="M954.4,-754.41C1002.84,-750.68 1103.96,-742.88 1165.61,-738.13"/>
+<text xml:space="preserve" text-anchor="middle" x="1051.8" y="-749.35" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- Account&#45;&#45;R_AccountContract -->
+<g id="edge23" class="edge">
+<title>Account--R_AccountContract</title>
+<path fill="none" stroke="#667085" d="M904.77,-737.95C881.18,-718.07 842.7,-685.59 809.65,-657.41 761.89,-616.7 706.02,-568.57 676.74,-543.31"/>
+<text xml:space="preserve" text-anchor="middle" x="788.06" y="-643.82" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Account&#45;&#45;A_CompanyCode -->
+<g id="edge41" class="edge">
+<title>Account--A_CompanyCode</title>
+<path fill="none" stroke="#667085" d="M954.25,-746.85C966.42,-742.55 980.82,-737.47 993.45,-733"/>
+</g>
+<!-- Account&#45;&#45;A_AccountName -->
+<g id="edge42" class="edge">
+<title>Account--A_AccountName</title>
+<path fill="none" stroke="#667085" d="M929.68,-738.19C935.28,-701.91 947.68,-621.68 952.67,-589.45"/>
+</g>
+<!-- Account&#45;&#45;A_LocationAddress -->
+<g id="edge43" class="edge">
+<title>Account--A_LocationAddress</title>
+<path fill="none" stroke="#667085" d="M945.58,-738.26C951.51,-732.76 958.21,-726.84 964.66,-721.77 1009.67,-686.38 1068,-652.86 1100.06,-635.37"/>
+</g>
+<!-- Account&#45;&#45;A_AccountID -->
+<g id="edge44" class="edge">
+<title>Account--A_AccountID</title>
+<path fill="none" stroke="#667085" d="M901.79,-775.09C884.45,-787.94 861.84,-804.69 846.57,-816"/>
+</g>
+<!-- BillingAccount&#45;&#45;A_BillingID -->
+<g id="edge45" class="edge">
+<title>BillingAccount--A_BillingID</title>
+<path fill="none" stroke="#667085" d="M1168.32,-946.33C1191.26,-924.38 1228.89,-888.37 1249.21,-868.92"/>
+</g>
+<!-- BillingAccount&#45;&#45;A_BillingAddress -->
+<g id="edge46" class="edge">
+<title>BillingAccount--A_BillingAddress</title>
+<path fill="none" stroke="#667085" d="M1180.4,-983.44C1208.71,-1000.1 1249.52,-1024.12 1274.23,-1038.67"/>
+</g>
+<!-- AccountMember&#45;&#45;R_MemberCustomer -->
+<g id="edge9" class="edge">
+<title>AccountMember--R_MemberCustomer</title>
+<path fill="none" stroke="#667085" d="M841.6,-1152.33C805.55,-1157.98 755.77,-1165.79 723.5,-1170.86"/>
+<text xml:space="preserve" text-anchor="middle" x="777.88" y="-1164.51" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- AccountMember&#45;&#45;A_MemberID -->
+<g id="edge47" class="edge">
+<title>AccountMember--A_MemberID</title>
+<path fill="none" stroke="#667085" d="M905.73,-1163.75C932.49,-1189.3 980.15,-1234.82 1003.59,-1257.2"/>
+</g>
+<!-- AccountMember&#45;&#45;A_MemberStart -->
+<g id="edge48" class="edge">
+<title>AccountMember--A_MemberStart</title>
+<path fill="none" stroke="#667085" d="M877.07,-1163.79C862.47,-1192.7 834.58,-1247.9 821.73,-1273.33"/>
+</g>
+<!-- AccountMember&#45;&#45;A_MemberEnd -->
+<g id="edge49" class="edge">
+<title>AccountMember--A_MemberEnd</title>
+<path fill="none" stroke="#667085" d="M931.25,-1149.74C959.02,-1152.49 994.18,-1155.97 1019.99,-1158.53"/>
+</g>
+<!-- AccountAlias&#45;&#45;A_AliasID -->
+<g id="edge50" class="edge">
+<title>AccountAlias--A_AliasID</title>
+<path fill="none" stroke="#667085" d="M1041.92,-202.49C1008.4,-161.2 927.94,-62.11 898.94,-26.4"/>
+</g>
+<!-- AccountAlias&#45;&#45;A_SourceSystem -->
+<g id="edge51" class="edge">
+<title>AccountAlias--A_SourceSystem</title>
+<path fill="none" stroke="#667085" d="M1019.68,-205.99C976.41,-188.63 905.92,-160.35 866.52,-144.55"/>
+</g>
+<!-- AccountAlias&#45;&#45;A_OriginalRecordID -->
+<g id="edge52" class="edge">
+<title>AccountAlias--A_OriginalRecordID</title>
+<path fill="none" stroke="#667085" d="M1063.76,-239.3C1080.45,-283.97 1122.83,-397.38 1137.52,-436.7"/>
+</g>
+<!-- AccountAlias&#45;&#45;A_OriginalData -->
+<g id="edge53" class="edge">
+<title>AccountAlias--A_OriginalData</title>
+<path fill="none" stroke="#667085" d="M1059.87,-202.39C1064.92,-171.13 1075.01,-108.61 1079.46,-81.02"/>
+</g>
+<!-- AccountAdmin&#45;&#45;A_AdminID -->
+<g id="edge54" class="edge">
+<title>AccountAdmin--A_AdminID</title>
+<path fill="none" stroke="#667085" d="M525.87,-630.76C511.97,-641.13 495.02,-653.77 482.77,-662.91"/>
+</g>
+<!-- AccountAdmin&#45;&#45;A_AdminName -->
+<g id="edge55" class="edge">
+<title>AccountAdmin--A_AdminName</title>
+<path fill="none" stroke="#667085" d="M534.06,-593.63C515.74,-573.58 485.07,-541.08 456.31,-515.52 387.53,-454.41 298.39,-390.24 260.67,-363.71"/>
+</g>
+<!-- Associate&#45;&#45;R_AssociateWriting -->
+<g id="edge15" class="edge">
+<title>Associate--R_AssociateWriting</title>
+<path fill="none" stroke="#667085" d="M949.6,-1532.92C991.71,-1532.01 1067.73,-1530.38 1109.64,-1529.48"/>
+<text xml:space="preserve" text-anchor="middle" x="1027.19" y="-1533.9" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Associate&#45;&#45;R_AssociateRelated -->
+<g id="edge21" class="edge">
+<title>Associate:n--R_AssociateRelated</title>
+<path fill="none" stroke="#667085" d="M919.48,-1551.57C919.48,-1551.57 841.21,-1564.39 793.51,-1572.21"/>
+<text xml:space="preserve" text-anchor="middle" x="853.38" y="-1561.66" font-family="Arial" font-size="9.00">N (source)</text>
+</g>
+<!-- Associate&#45;&#45;A_AssociateID -->
+<g id="edge56" class="edge">
+<title>Associate--A_AssociateID</title>
+<path fill="none" stroke="#667085" d="M917.04,-1552.12C911.42,-1594.89 897.65,-1699.59 892.68,-1737.35"/>
+</g>
+<!-- Associate&#45;&#45;A_AssociateName -->
+<g id="edge57" class="edge">
+<title>Associate--A_AssociateName</title>
+<path fill="none" stroke="#667085" d="M934.18,-1551.93C961.99,-1586.68 1021.72,-1661.3 1046.1,-1691.76"/>
+</g>
+<!-- Associate&#45;&#45;A_HomeGeography -->
+<g id="edge58" class="edge">
+<title>Associate--A_HomeGeography</title>
+<path fill="none" stroke="#667085" d="M927.71,-1515.13C938.18,-1491.67 956.01,-1451.7 965.33,-1430.81"/>
+</g>
+<!-- WritingNumber&#45;&#45;R_WritingSit -->
+<g id="edge17" class="edge">
+<title>WritingNumber--R_WritingSit</title>
+<path fill="none" stroke="#667085" d="M1355.02,-1437.16C1379.09,-1411.44 1419.93,-1362.26 1434.94,-1310.94 1444.34,-1278.79 1440.51,-1239.65 1436.44,-1215.24"/>
+<text xml:space="preserve" text-anchor="middle" x="1432.44" y="-1313.63" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- WritingNumber&#45;&#45;A_WritingNumber -->
+<g id="edge59" class="edge">
+<title>WritingNumber--A_WritingNumber</title>
+<path fill="none" stroke="#667085" d="M1336.03,-1474.15C1334.47,-1523.09 1330.28,-1655.42 1328.91,-1698.49"/>
+</g>
+<!-- WritingNumber&#45;&#45;A_WritingCode -->
+<g id="edge60" class="edge">
+<title>WritingNumber--A_WritingCode</title>
+<path fill="none" stroke="#667085" d="M1341.39,-1437.36C1349.1,-1407.84 1364.07,-1350.46 1370.87,-1324.4"/>
+</g>
+<!-- WritingNumber&#45;&#45;A_LicenseNumber -->
+<g id="edge61" class="edge">
+<title>WritingNumber--A_LicenseNumber</title>
+<path fill="none" stroke="#667085" d="M1315.77,-1437.1C1287.74,-1412.07 1238.58,-1368.19 1214.11,-1346.35"/>
+</g>
+<!-- WritingNumber&#45;&#45;A_LicenseState -->
+<g id="edge62" class="edge">
+<title>WritingNumber--A_LicenseState</title>
+<path fill="none" stroke="#667085" d="M1366.5,-1474.26C1436.87,-1517.98 1611.5,-1626.48 1670.72,-1663.27"/>
+</g>
+<!-- WritingNumber&#45;&#45;A_LicenseExpiration -->
+<g id="edge63" class="edge">
+<title>WritingNumber--A_LicenseExpiration</title>
+<path fill="none" stroke="#667085" d="M1378.43,-1453.75C1444.35,-1450.67 1572.65,-1444.69 1648.09,-1441.17"/>
+</g>
+<!-- ManagerContract&#45;&#45;R_ManagerHierarchy -->
+<g id="edge19" class="edge">
+<title>ManagerContract:n--R_ManagerHierarchy</title>
+<path fill="none" stroke="#667085" d="M1490.68,-868.76C1490.68,-868.76 1544.11,-916.07 1594.6,-940.66 1625.96,-955.94 1663.92,-967.3 1692.24,-974.52"/>
+<text xml:space="preserve" text-anchor="middle" x="1563.6" y="-943.37" font-family="Arial" font-size="9.00">N (subordinate)</text>
+</g>
+<!-- ManagerContract&#45;&#45;R_ManagerAssignment -->
+<g id="edge31" class="edge">
+<title>ManagerContract--R_ManagerAssignment</title>
+<path fill="none" stroke="#667085" d="M1502.23,-832.57C1535.71,-779.9 1632.58,-627.5 1667.37,-572.76"/>
+<text xml:space="preserve" text-anchor="middle" x="1581.81" y="-706.14" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- ManagerContract&#45;&#45;A_SitCodeID -->
+<g id="edge64" class="edge">
+<title>ManagerContract--A_SitCodeID</title>
+<path fill="none" stroke="#667085" d="M1523.02,-869.25C1548.87,-884.04 1584.33,-904.32 1606.48,-916.99"/>
+</g>
+<!-- ManagerContract&#45;&#45;A_SitCode -->
+<g id="edge65" class="edge">
+<title>ManagerContract--A_SitCode</title>
+<path fill="none" stroke="#667085" d="M1532.45,-832.24C1556.17,-821.72 1584.95,-808.96 1604.57,-800.26"/>
+</g>
+<!-- ManagerContract&#45;&#45;A_OfficialSit -->
+<g id="edge66" class="edge">
+<title>ManagerContract--A_OfficialSit</title>
+<path fill="none" stroke="#667085" d="M1485.31,-869.22C1476.09,-900.93 1457.46,-965.03 1449.36,-992.9"/>
+</g>
+<!-- ManagerContract&#45;&#45;A_SitStart -->
+<g id="edge67" class="edge">
+<title>ManagerContract--A_SitStart</title>
+<path fill="none" stroke="#667085" d="M1449.69,-832.22C1433.71,-824.99 1415.94,-816.96 1402.1,-810.7"/>
+</g>
+<!-- ManagerContract&#45;&#45;A_SitEnd -->
+<g id="edge68" class="edge">
+<title>ManagerContract--A_SitEnd</title>
+<path fill="none" stroke="#667085" d="M1492.41,-832.28C1495.72,-796.83 1502.91,-720.06 1505.84,-688.71"/>
+</g>
+<!-- Contract&#45;&#45;R_ContractBenefit -->
+<g id="edge25" class="edge">
+<title>Contract--R_ContractBenefit</title>
+<path fill="none" stroke="#667085" d="M353.37,-682.28C365.74,-648.21 392.08,-575.63 405.11,-539.73"/>
+<text xml:space="preserve" text-anchor="middle" x="376.49" y="-614.39" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- Contract&#45;&#45;A_ContractNumber -->
+<g id="edge69" class="edge">
+<title>Contract--A_ContractNumber</title>
+<path fill="none" stroke="#667085" d="M319.34,-713.59C273.84,-734.99 183.15,-777.64 138.49,-798.65"/>
+</g>
+<!-- Contract&#45;&#45;A_IssueDate -->
+<g id="edge70" class="edge">
+<title>Contract--A_IssueDate</title>
+<path fill="none" stroke="#667085" d="M319.19,-686.67C259.2,-655.98 117.51,-583.5 62.42,-555.32"/>
+</g>
+<!-- Contract&#45;&#45;A_ContractStatus -->
+<g id="edge71" class="edge">
+<title>Contract--A_ContractStatus</title>
+<path fill="none" stroke="#667085" d="M333.76,-682.17C305.89,-642.12 240.64,-548.35 216.21,-513.24"/>
+</g>
+<!-- ContractBenefit&#45;&#45;R_BenefitPremium -->
+<g id="edge27" class="edge">
+<title>ContractBenefit--R_BenefitPremium</title>
+<path fill="none" stroke="#667085" d="M692.91,-362.4C750.78,-349.2 852.66,-325.95 907.05,-313.54"/>
+<text xml:space="preserve" text-anchor="middle" x="798.78" y="-340.37" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- ContractBenefit&#45;&#45;A_BenefitID -->
+<g id="edge72" class="edge">
+<title>ContractBenefit--A_BenefitID</title>
+<path fill="none" stroke="#667085" d="M644.24,-353.83C631.69,-312.81 601.65,-214.64 590.61,-178.56"/>
+</g>
+<!-- ContractBenefit&#45;&#45;A_BenefitType -->
+<g id="edge73" class="edge">
+<title>ContractBenefit--A_BenefitType</title>
+<path fill="none" stroke="#667085" d="M658.18,-353.91C673.17,-320.89 704.37,-252.14 717.53,-223.16"/>
+</g>
+<!-- ContractBenefit&#45;&#45;A_BenefitEffective -->
+<g id="edge74" class="edge">
+<title>ContractBenefit--A_BenefitEffective</title>
+<path fill="none" stroke="#667085" d="M622.39,-353.66C546.75,-302.57 336.9,-160.83 273.17,-117.78"/>
+</g>
+<!-- ContractPremium&#45;&#45;R_PremiumAssignment -->
+<g id="edge29" class="edge">
+<title>ContractPremium--R_PremiumAssignment</title>
+<path fill="none" stroke="#667085" d="M1232.41,-294.92C1286.89,-300.26 1375.55,-308.94 1428.43,-314.11"/>
+<text xml:space="preserve" text-anchor="middle" x="1328.52" y="-307.28" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- ContractPremium&#45;&#45;A_PremiumID -->
+<g id="edge75" class="edge">
+<title>ContractPremium--A_PremiumID</title>
+<path fill="none" stroke="#667085" d="M1189.69,-271.96C1201.29,-226.7 1231.12,-110.41 1241.36,-70.5"/>
+</g>
+<!-- ContractPremium&#45;&#45;A_PremiumAmount -->
+<g id="edge76" class="edge">
+<title>ContractPremium--A_PremiumAmount</title>
+<path fill="none" stroke="#667085" d="M1210.06,-271.95C1251.87,-241.38 1334.82,-180.73 1371.41,-153.98"/>
+</g>
+<!-- ContractPremium&#45;&#45;A_PremiumEffective -->
+<g id="edge77" class="edge">
+<title>ContractPremium--A_PremiumEffective</title>
+<path fill="none" stroke="#667085" d="M1213.85,-308.73C1238.55,-324.52 1273.45,-346.84 1295.14,-360.71"/>
+</g>
+<!-- Premium_MgmtContract&#45;&#45;A_AssignmentID -->
+<g id="edge78" class="edge">
+<title>Premium_MgmtContract--A_AssignmentID</title>
+<path fill="none" stroke="#667085" d="M1629.12,-372.38C1675.73,-330.71 1788.89,-229.54 1829.27,-193.43"/>
+</g>
+<!-- Premium_MgmtContract&#45;&#45;A_AssignmentStart -->
+<g id="edge79" class="edge">
+<title>Premium_MgmtContract--A_AssignmentStart</title>
+<path fill="none" stroke="#667085" d="M1591.45,-409C1570.43,-431.4 1535.35,-468.76 1516.83,-488.49"/>
+</g>
+<!-- Premium_MgmtContract&#45;&#45;A_AssignmentEnd -->
+<g id="edge80" class="edge">
+<title>Premium_MgmtContract--A_AssignmentEnd</title>
+<path fill="none" stroke="#667085" d="M1607.75,-372.19C1605.04,-316.33 1596.98,-150.14 1594.62,-101.41"/>
+</g>
+<!-- Customer&#45;&#45;R_CustomerRelated -->
+<g id="edge33" class="edge">
+<title>Customer:n--R_CustomerRelated</title>
+<path fill="none" stroke="#667085" d="M566.63,-1069.43C566.63,-1069.43 468.48,-1119.05 421.7,-1142.7"/>
+<text xml:space="preserve" text-anchor="middle" x="490.7" y="-1099.9" font-family="Arial" font-size="9.00">N (source)</text>
+</g>
+<!-- Customer&#45;&#45;R_CustomerContract -->
+<g id="edge35" class="edge">
+<title>Customer--R_CustomerContract</title>
+<path fill="none" stroke="#667085" d="M536.77,-1033.24C493.03,-1006.6 412.42,-957.49 372.41,-933.11"/>
+<text xml:space="preserve" text-anchor="middle" x="449.94" y="-985.03" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- Customer&#45;&#45;R_CustomerBenefit -->
+<g id="edge37" class="edge">
+<title>Customer--R_CustomerBenefit</title>
+<path fill="none" stroke="#667085" d="M565.91,-1033.05C564.81,-992.92 564.71,-894.77 585.7,-816.19 596.83,-774.5 620.77,-729.86 635.44,-704.81"/>
+<text xml:space="preserve" text-anchor="middle" x="572.26" y="-867.57" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- Customer&#45;&#45;R_CustomerAssociate -->
+<g id="edge39" class="edge">
+<title>Customer--R_CustomerAssociate</title>
+<path fill="none" stroke="#667085" d="M575.24,-1069.72C601.57,-1125.62 680.9,-1294.04 708.85,-1353.38"/>
+<text xml:space="preserve" text-anchor="middle" x="638.19" y="-1212.96" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- Customer&#45;&#45;A_CustomerID -->
+<g id="edge81" class="edge">
+<title>Customer--A_CustomerID</title>
+<path fill="none" stroke="#667085" d="M558.26,-1033C545.63,-1005.16 521.97,-953.05 510.77,-928.37"/>
+</g>
+<!-- Customer&#45;&#45;A_CustomerName -->
+<g id="edge82" class="edge">
+<title>Customer--A_CustomerName</title>
+<path fill="none" stroke="#667085" d="M596.62,-1051C616.7,-1050.71 643.75,-1050.33 667.76,-1049.98"/>
+</g>
+<!-- Customer&#45;&#45;A_CustomerType -->
+<g id="edge83" class="edge">
+<title>Customer--A_CustomerType</title>
+<path fill="none" stroke="#667085" d="M566.26,-1069.92C565.57,-1103.69 564.14,-1174.6 563.54,-1204.5"/>
+</g>
+<!-- R_Billing&#45;&#45;BillingAccount -->
+<g id="edge2" class="edge">
+<title>R_Billing--BillingAccount</title>
+<path fill="none" stroke="#667085" d="M1050.76,-895.5C1069.36,-908.65 1100.47,-930.65 1122.69,-946.35"/>
+<text xml:space="preserve" text-anchor="middle" x="1082.12" y="-922.67" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_Billing&#45;&#45;R_BillingPurpose -->
+<g id="edge84" class="edge">
+<title>R_Billing--R_BillingPurpose</title>
+<path fill="none" stroke="#667085" d="M1029.59,-905.2C1021.26,-938 1005.35,-1000.64 998.36,-1028.2"/>
+</g>
+<!-- R_Billing&#45;&#45;R_EmployeeClass -->
+<g id="edge85" class="edge">
+<title>R_Billing--R_EmployeeClass</title>
+<path fill="none" stroke="#667085" d="M1044.35,-901.31C1068.74,-945.28 1133.48,-1061.98 1155.73,-1102.08"/>
+</g>
+<!-- R_AccountRelated&#45;&#45;Account -->
+<g id="edge4" class="edge">
+<title>R_AccountRelated--Account:s</title>
+<path fill="none" stroke="#667085" d="M874.05,-672.09C893.72,-696.85 926.84,-738.53 926.84,-738.53"/>
+<text xml:space="preserve" text-anchor="middle" x="886.56" y="-717.3" font-family="Arial" font-size="9.00">N (related)</text>
+</g>
+<!-- R_AccountRelated&#45;&#45;R_AccountType -->
+<g id="edge86" class="edge">
+<title>R_AccountRelated--R_AccountType</title>
+<path fill="none" stroke="#667085" d="M854.48,-631.54C842.25,-579.76 812.55,-454.09 802.71,-412.42"/>
+</g>
+<!-- R_AccountAdmin&#45;&#45;AccountAdmin -->
+<g id="edge6" class="edge">
+<title>R_AccountAdmin--AccountAdmin</title>
+<path fill="none" stroke="#667085" d="M727.31,-699.41C721.45,-693.18 714.48,-686.57 707.26,-681.55 671.15,-656.43 624.48,-637.18 591.53,-625.41"/>
+<text xml:space="preserve" text-anchor="middle" x="659.74" y="-658.32" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_AccountAdmin&#45;&#45;R_AdminRole -->
+<g id="edge87" class="edge">
+<title>R_AccountAdmin--R_AdminRole</title>
+<path fill="none" stroke="#667085" d="M737.8,-742.15C728.3,-782.86 709.12,-865.08 701.58,-897.37"/>
+</g>
+<!-- R_AccountMember&#45;&#45;AccountMember -->
+<g id="edge8" class="edge">
+<title>R_AccountMember--AccountMember</title>
+<path fill="none" stroke="#667085" d="M853.79,-1004.88C861.31,-1037.26 875.12,-1096.71 882.11,-1126.81"/>
+<text xml:space="preserve" text-anchor="middle" x="864.9" y="-1069.4" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_MemberCustomer&#45;&#45;Customer -->
+<g id="edge10" class="edge">
+<title>R_MemberCustomer--Customer</title>
+<path fill="none" stroke="#667085" d="M675.32,-1160.17C652.29,-1137.14 609.56,-1094.38 585.09,-1069.9"/>
+<text xml:space="preserve" text-anchor="middle" x="628.24" y="-1118.28" font-family="Arial" font-size="9.00">1</text>
+</g>
+<!-- R_AccountAlias&#45;&#45;AccountAlias -->
+<g id="edge12" class="edge">
+<title>R_AccountAlias--AccountAlias</title>
+<path fill="none" stroke="#667085" d="M970.4,-440.47C988.53,-394.44 1032.29,-283.35 1049.63,-239.33"/>
+<text xml:space="preserve" text-anchor="middle" x="1007.06" y="-341.85" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_AccountManager&#45;&#45;ManagerContract -->
+<g id="edge14" class="edge">
+<title>R_AccountManager--ManagerContract</title>
+<path fill="none" stroke="#667085" d="M1239.46,-750.16C1264.64,-767.42 1307.16,-794.71 1347.1,-811.67 1378.25,-824.89 1415.12,-834.82 1443.69,-841.36"/>
+<text xml:space="preserve" text-anchor="middle" x="1343.87" y="-814.37" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_AccountManager&#45;&#45;R_ServiceRole -->
+<g id="edge88" class="edge">
+<title>R_AccountManager--R_ServiceRole</title>
+<path fill="none" stroke="#667085" d="M1231.34,-714.53C1256.75,-679.85 1308.93,-608.62 1330.55,-579.11"/>
+</g>
+<!-- R_AssociateWriting&#45;&#45;WritingNumber -->
+<g id="edge16" class="edge">
+<title>R_AssociateWriting--WritingNumber</title>
+<path fill="none" stroke="#667085" d="M1160.5,-1521.01C1192.4,-1509.18 1253.52,-1486.51 1294.69,-1471.24"/>
+<text xml:space="preserve" text-anchor="middle" x="1220.87" y="-1500.12" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_WritingSit&#45;&#45;ManagerContract -->
+<g id="edge18" class="edge">
+<title>R_WritingSit--ManagerContract</title>
+<path fill="none" stroke="#667085" d="M1444.75,-1172.71C1465.9,-1140.24 1506.04,-1071.59 1514.83,-1006.34 1521.53,-956.49 1506.12,-897.93 1496.92,-868.93"/>
+<text xml:space="preserve" text-anchor="middle" x="1511.58" y="-1009.03" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_ManagerHierarchy&#45;&#45;ManagerContract -->
+<g id="edge20" class="edge">
+<title>R_ManagerHierarchy--ManagerContract:s</title>
+<path fill="none" stroke="#667085" d="M1714.11,-965.92C1702.3,-955.12 1686.92,-941.11 1673.17,-928.81 1667.22,-923.48 1666.31,-921.4 1659.69,-916.95 1590.04,-870.13 1490.68,-832.76 1490.68,-832.76"/>
+<text xml:space="preserve" text-anchor="middle" x="1590.07" y="-889.36" font-family="Arial" font-size="9.00">1 (upline)</text>
+</g>
+<!-- R_ManagerHierarchy&#45;&#45;R_HierarchyLevel -->
+<g id="edge89" class="edge">
+<title>R_ManagerHierarchy--R_HierarchyLevel</title>
+<path fill="none" stroke="#667085" d="M1725.9,-1006.36C1712.66,-1044.84 1686.04,-1122.16 1675.22,-1153.61"/>
+</g>
+<!-- R_ManagerHierarchy&#45;&#45;R_HierarchyStart -->
+<g id="edge90" class="edge">
+<title>R_ManagerHierarchy--R_HierarchyStart</title>
+<path fill="none" stroke="#667085" d="M1755.21,-966.89C1783.27,-944.81 1831.71,-906.7 1857.05,-886.76"/>
+</g>
+<!-- R_ManagerHierarchy&#45;&#45;R_HierarchyEnd -->
+<g id="edge91" class="edge">
+<title>R_ManagerHierarchy--R_HierarchyEnd</title>
+<path fill="none" stroke="#667085" d="M1748.72,-1003.71C1780.53,-1045.62 1853.82,-1142.17 1880.71,-1177.59"/>
+</g>
+<!-- R_AssociateRelated&#45;&#45;Associate -->
+<g id="edge22" class="edge">
+<title>R_AssociateRelated--Associate:s</title>
+<path fill="none" stroke="#667085" d="M785.04,-1567.49C831.23,-1549.65 919.48,-1515.57 919.48,-1515.57"/>
+<text xml:space="preserve" text-anchor="middle" x="848.33" y="-1537.54" font-family="Arial" font-size="9.00">N (related)</text>
+</g>
+<!-- R_AssociateRelated&#45;&#45;R_AssociateType -->
+<g id="edge92" class="edge">
+<title>R_AssociateRelated--R_AssociateType</title>
+<path fill="none" stroke="#667085" d="M737.1,-1592.36C691.81,-1623.9 583.72,-1699.18 540.52,-1729.27"/>
+</g>
+<!-- R_AccountContract&#45;&#45;Contract -->
+<g id="edge24" class="edge">
+<title>R_AccountContract--Contract</title>
+<path fill="none" stroke="#667085" d="M623.45,-537.89C592.51,-549.71 545.35,-569.03 506.7,-590.42 455.77,-618.6 400.82,-658.89 370.39,-682.17"/>
+<text xml:space="preserve" text-anchor="middle" x="487.23" y="-602.41" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_AccountContract&#45;&#45;R_AccountContractStart -->
+<g id="edge93" class="edge">
+<title>R_AccountContract--R_AccountContractStart</title>
+<path fill="none" stroke="#667085" d="M634.78,-508.96C608.86,-488.81 566.07,-455.56 542.96,-437.59"/>
+</g>
+<!-- R_AccountContract&#45;&#45;R_AccountContractEnd -->
+<g id="edge94" class="edge">
+<title>R_AccountContract--R_AccountContractEnd</title>
+<path fill="none" stroke="#667085" d="M644.89,-546.7C632.69,-568.61 612.77,-603.96 594.78,-634.02 566.76,-680.83 531.87,-735.35 515.95,-760.03"/>
+</g>
+<!-- R_ContractBenefit&#45;&#45;ContractBenefit -->
+<g id="edge26" class="edge">
+<title>R_ContractBenefit--ContractBenefit</title>
+<path fill="none" stroke="#667085" d="M434.77,-507.21C463.56,-491.96 515.31,-463.87 557.86,-437.01 581.15,-422.3 606.7,-404.14 624.95,-390.8"/>
+<text xml:space="preserve" text-anchor="middle" x="528.87" y="-455.48" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_BenefitPremium&#45;&#45;ContractPremium -->
+<g id="edge28" class="edge">
+<title>R_BenefitPremium--ContractPremium</title>
+<path fill="none" stroke="#667085" d="M992.25,-302.18C1034.63,-299.56 1095.77,-295.79 1137.76,-293.19"/>
+<text xml:space="preserve" text-anchor="middle" x="1061.9" y="-300.38" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_PremiumAssignment&#45;&#45;Premium_MgmtContract -->
+<g id="edge30" class="edge">
+<title>R_PremiumAssignment--Premium_MgmtContract</title>
+<path fill="none" stroke="#667085" d="M1497.5,-331.82C1518.94,-343.17 1549.86,-359.55 1573.66,-372.15"/>
+<text xml:space="preserve" text-anchor="middle" x="1531.45" y="-354.22" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_ManagerAssignment&#45;&#45;Premium_MgmtContract -->
+<g id="edge32" class="edge">
+<title>R_ManagerAssignment--Premium_MgmtContract</title>
+<path fill="none" stroke="#667085" d="M1670.67,-531.68C1656.55,-499.56 1629.96,-439.13 1616.66,-408.89"/>
+<text xml:space="preserve" text-anchor="middle" x="1640.11" y="-472.28" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_ManagerAssignment&#45;&#45;R_WritingRole -->
+<g id="edge103" class="edge">
+<title>R_ManagerAssignment--R_WritingRole</title>
+<path fill="none" stroke="#667085" d="M1702.42,-537.51C1729.07,-519.24 1773.04,-489.09 1797.64,-472.22"/>
+</g>
+<!-- R_ManagerAssignment&#45;&#45;R_CommissionBasis -->
+<g id="edge104" class="edge">
+<title>R_ManagerAssignment--R_CommissionBasis</title>
+<path fill="none" stroke="#667085" d="M1716.93,-561.53C1760.23,-571.67 1831.99,-588.47 1878.41,-599.34"/>
+</g>
+<!-- R_ManagerAssignment&#45;&#45;R_ProductionGeo -->
+<g id="edge105" class="edge">
+<title>R_ManagerAssignment--R_ProductionGeo</title>
+<path fill="none" stroke="#667085" d="M1690.35,-573.86C1705.17,-603.87 1731.99,-658.22 1744.48,-683.52"/>
+</g>
+<!-- R_CustomerRelated&#45;&#45;Customer -->
+<g id="edge34" class="edge">
+<title>R_CustomerRelated--Customer:s</title>
+<path fill="none" stroke="#667085" d="M417.53,-1140.53C462.34,-1108.34 566.63,-1033.43 566.63,-1033.43"/>
+<text xml:space="preserve" text-anchor="middle" x="487.63" y="-1077.61" font-family="Arial" font-size="9.00">N (related)</text>
+</g>
+<!-- R_CustomerRelated&#45;&#45;R_CustomerRelationType -->
+<g id="edge95" class="edge">
+<title>R_CustomerRelated--R_CustomerRelationType</title>
+<path fill="none" stroke="#667085" d="M386.05,-1174.22C348.3,-1237.94 228.08,-1440.89 195.91,-1495.2"/>
+</g>
+<!-- R_CustomerContract&#45;&#45;Contract -->
+<g id="edge36" class="edge">
+<title>R_CustomerContract--Contract</title>
+<path fill="none" stroke="#667085" d="M348.37,-893.19C347.98,-848.74 347.18,-757.92 346.84,-719.05"/>
+<text xml:space="preserve" text-anchor="middle" x="344.33" y="-806.72" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_CustomerContract&#45;&#45;R_ContractRole -->
+<g id="edge96" class="edge">
+<title>R_CustomerContract--R_ContractRole</title>
+<path fill="none" stroke="#667085" d="M340.01,-940.23C326.86,-973.33 302.13,-1035.61 291.26,-1062.99"/>
+</g>
+<!-- R_CustomerContract&#45;&#45;R_ContractRoleStart -->
+<g id="edge97" class="edge">
+<title>R_CustomerContract--R_ContractRoleStart</title>
+<path fill="none" stroke="#667085" d="M331.72,-936.11C276.78,-993.1 103.73,-1172.61 55.5,-1222.64"/>
+</g>
+<!-- R_CustomerContract&#45;&#45;R_ContractRoleEnd -->
+<g id="edge98" class="edge">
+<title>R_CustomerContract--R_ContractRoleEnd</title>
+<path fill="none" stroke="#667085" d="M303.26,-922.92C279.12,-925.21 249.86,-927.99 227.39,-930.13"/>
+</g>
+<!-- R_CustomerBenefit&#45;&#45;ContractBenefit -->
+<g id="edge38" class="edge">
+<title>R_CustomerBenefit--ContractBenefit</title>
+<path fill="none" stroke="#667085" d="M635.21,-664.96C618.23,-636.18 590.06,-580.59 590.31,-529 590.57,-476.01 620.56,-419.13 637.88,-390.67"/>
+<text xml:space="preserve" text-anchor="middle" x="587.08" y="-529.84" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_CustomerBenefit&#45;&#45;R_BeneficiaryRole -->
+<g id="edge99" class="edge">
+<title>R_CustomerBenefit--R_BeneficiaryRole</title>
+<path fill="none" stroke="#667085" d="M647.9,-710.41C648.07,-737.9 648.34,-780.52 648.48,-802.32"/>
+</g>
+<!-- R_CustomerBenefit&#45;&#45;R_BenefitShare -->
+<g id="edge100" class="edge">
+<title>R_CustomerBenefit--R_BenefitShare</title>
+<path fill="none" stroke="#667085" d="M667.77,-668.43C695.39,-645.94 744.59,-605.86 769.76,-585.36"/>
+</g>
+<!-- R_CustomerAssociate&#45;&#45;Associate -->
+<g id="edge40" class="edge">
+<title>R_CustomerAssociate--Associate</title>
+<path fill="none" stroke="#667085" d="M738.71,-1390.19C776.1,-1419.85 856.44,-1483.56 896.2,-1515.1"/>
+<text xml:space="preserve" text-anchor="middle" x="813.32" y="-1454.64" font-family="Arial" font-size="9.00">N</text>
+</g>
+<!-- R_CustomerAssociate&#45;&#45;R_InheritanceShare -->
+<g id="edge101" class="edge">
+<title>R_CustomerAssociate--R_InheritanceShare</title>
+<path fill="none" stroke="#667085" d="M703.57,-1392.94C681.34,-1420.2 640.41,-1470.41 620.79,-1494.48"/>
+</g>
+<!-- R_CustomerAssociate&#45;&#45;R_InheritanceEffective -->
+<g id="edge102" class="edge">
+<title>R_CustomerAssociate--R_InheritanceEffective</title>
+<path fill="none" stroke="#667085" d="M691.45,-1387.06C632.54,-1414.54 494.12,-1479.1 436.87,-1505.8"/>
+</g>
+<!-- Account -->
+<g id="node1" class="node">
+<title>Account</title>
+<polygon fill="#e5f1fa" stroke="#344054" stroke-width="1.2" points="953.84,-774.53 899.84,-774.53 899.84,-738.53 953.84,-738.53 953.84,-774.53"/>
+<text xml:space="preserve" text-anchor="middle" x="926.84" y="-753.53" font-family="Arial" font-size="10.00">Account</text>
+</g>
+<!-- BillingAccount -->
+<g id="node2" class="node">
+<title>BillingAccount</title>
+<polygon fill="#e5f1fa" stroke="#344054" stroke-width="1.2" points="1188.32,-982.9 1109.51,-982.9 1109.51,-946.9 1188.32,-946.9 1188.32,-982.9"/>
+<text xml:space="preserve" text-anchor="middle" x="1148.91" y="-961.9" font-family="Arial" font-size="10.00">BillingAccount</text>
+</g>
+<!-- AccountMember -->
+<g id="node3" class="node">
+<title>AccountMember</title>
+<polygon fill="#e5f1fa" stroke="#344054" stroke-width="1.2" points="930.81,-1163.3 842.01,-1163.3 842.01,-1127.3 930.81,-1127.3 930.81,-1163.3"/>
+<text xml:space="preserve" text-anchor="middle" x="886.41" y="-1142.3" font-family="Arial" font-size="10.00">AccountMember</text>
+</g>
+<!-- AccountAlias -->
+<g id="node4" class="node">
+<title>AccountAlias</title>
+<polygon fill="#e5f1fa" stroke="#344054" stroke-width="1.2" points="1093.79,-238.91 1019.98,-238.91 1019.98,-202.91 1093.79,-202.91 1093.79,-238.91"/>
+<text xml:space="preserve" text-anchor="middle" x="1056.88" y="-217.91" font-family="Arial" font-size="10.00">AccountAlias</text>
+</g>
+<!-- AccountAdmin -->
+<g id="node5" class="node">
+<title>AccountAdmin</title>
+<polygon fill="#e5f1fa" stroke="#344054" stroke-width="1.2" points="590.98,-630.22 510.5,-630.22 510.5,-594.22 590.98,-594.22 590.98,-630.22"/>
+<text xml:space="preserve" text-anchor="middle" x="550.74" y="-609.22" font-family="Arial" font-size="10.00">AccountAdmin</text>
+</g>
+<!-- Associate -->
+<g id="node6" class="node">
+<title>Associate</title>
+<polygon fill="#fff0cf" stroke="#344054" stroke-width="1.2" points="949.16,-1551.57 889.8,-1551.57 889.8,-1515.57 949.16,-1515.57 949.16,-1551.57"/>
+<text xml:space="preserve" text-anchor="middle" x="919.48" y="-1530.57" font-family="Arial" font-size="10.00">Associate</text>
+</g>
+<!-- WritingNumber -->
+<g id="node7" class="node">
+<title>WritingNumber</title>
+<polygon fill="#fff0cf" stroke="#344054" stroke-width="1.2" points="1377.95,-1473.7 1295.27,-1473.7 1295.27,-1437.7 1377.95,-1437.7 1377.95,-1473.7"/>
+<text xml:space="preserve" text-anchor="middle" x="1336.61" y="-1452.7" font-family="Arial" font-size="10.00">WritingNumber</text>
+</g>
+<!-- ManagerContract -->
+<g id="node8" class="node">
+<title>ManagerContract</title>
+<polygon fill="#fff0cf" stroke="#344054" stroke-width="1.2" points="1537.31,-868.76 1444.05,-868.76 1444.05,-832.76 1537.31,-832.76 1537.31,-868.76"/>
+<text xml:space="preserve" text-anchor="middle" x="1490.68" y="-847.76" font-family="Arial" font-size="10.00">ManagerContract</text>
+</g>
+<!-- Contract -->
+<g id="node9" class="node">
+<title>Contract</title>
+<polygon fill="#f0e5f8" stroke="#344054" stroke-width="1.2" points="373.68,-718.73 319.68,-718.73 319.68,-682.73 373.68,-682.73 373.68,-718.73"/>
+<text xml:space="preserve" text-anchor="middle" x="346.68" y="-697.73" font-family="Arial" font-size="10.00">Contract</text>
+</g>
+<!-- ContractBenefit -->
+<g id="node10" class="node">
+<title>ContractBenefit</title>
+<polygon fill="#f0e5f8" stroke="#344054" stroke-width="1.2" points="692.33,-390.23 607.4,-390.23 607.4,-354.23 692.33,-354.23 692.33,-390.23"/>
+<text xml:space="preserve" text-anchor="middle" x="649.87" y="-369.23" font-family="Arial" font-size="10.00">ContractBenefit</text>
+</g>
+<!-- ContractPremium -->
+<g id="node11" class="node">
+<title>ContractPremium</title>
+<polygon fill="#f0e5f8" stroke="#344054" stroke-width="1.2" points="1231.89,-308.28 1138.09,-308.28 1138.09,-272.28 1231.89,-272.28 1231.89,-308.28"/>
+<text xml:space="preserve" text-anchor="middle" x="1184.99" y="-287.28" font-family="Arial" font-size="10.00">ContractPremium</text>
+</g>
+<!-- Premium_MgmtContract -->
+<g id="node12" class="node">
+<title>Premium_MgmtContract</title>
+<polygon fill="#f0e5f8" stroke="#344054" stroke-width="1.2" points="1670.83,-408.68 1546.47,-408.68 1546.47,-372.68 1670.83,-372.68 1670.83,-408.68"/>
+<text xml:space="preserve" text-anchor="middle" x="1608.65" y="-387.68" font-family="Arial" font-size="10.00">Premium_MgmtContract</text>
+</g>
+<!-- Customer -->
+<g id="node13" class="node">
+<title>Customer</title>
+<polygon fill="#fbe3eb" stroke="#344054" stroke-width="1.2" points="596.3,-1069.43 536.96,-1069.43 536.96,-1033.43 596.3,-1033.43 596.3,-1069.43"/>
+<text xml:space="preserve" text-anchor="middle" x="566.63" y="-1048.43" font-family="Arial" font-size="10.00">Customer</text>
+</g>
+<!-- R_Billing -->
+<g id="node14" class="node">
+<title>R_Billing</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="1034.9,-909.49 1007.08,-884.29 1034.9,-859.09 1062.72,-884.29 1034.9,-909.49"/>
+<text xml:space="preserve" text-anchor="middle" x="1034.9" y="-881.59" font-family="Arial" font-size="9.00">Uses</text>
+</g>
+<!-- R_AccountRelated -->
+<g id="node15" class="node">
+<title>R_AccountRelated</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="859.84,-679.41 814.09,-654.21 859.84,-629.01 905.58,-654.21 859.84,-679.41"/>
+<text xml:space="preserve" text-anchor="middle" x="859.84" y="-651.51" font-family="Arial" font-size="9.00">Related To</text>
+</g>
+<!-- R_AccountAdmin -->
+<g id="node16" class="node">
+<title>R_AccountAdmin</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="743.31,-743.77 681.17,-718.57 743.31,-693.37 805.44,-718.57 743.31,-743.77"/>
+<text xml:space="preserve" text-anchor="middle" x="743.31" y="-715.87" font-family="Arial" font-size="9.00">Administered By</text>
+</g>
+<!-- R_AccountMember -->
+<g id="node17" class="node">
+<title>R_AccountMember</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="848.61,-1007.8 810.12,-982.6 848.61,-957.4 887.11,-982.6 848.61,-1007.8"/>
+<text xml:space="preserve" text-anchor="middle" x="848.61" y="-979.9" font-family="Arial" font-size="9.00">Employs</text>
+</g>
+<!-- R_MemberCustomer -->
+<g id="node18" class="node">
+<title>R_MemberCustomer</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="691.08,-1201.14 651.43,-1175.94 691.08,-1150.74 730.72,-1175.94 691.08,-1201.14"/>
+<text xml:space="preserve" text-anchor="middle" x="691.08" y="-1173.24" font-family="Arial" font-size="9.00">Identifies</text>
+</g>
+<!-- R_AccountAlias -->
+<g id="node19" class="node">
+<title>R_AccountAlias</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="962.34,-486.14 921.18,-460.94 962.34,-435.74 1003.51,-460.94 962.34,-486.14"/>
+<text xml:space="preserve" text-anchor="middle" x="962.34" y="-458.24" font-family="Arial" font-size="9.00">Has Alias</text>
+</g>
+<!-- R_AccountManager -->
+<g id="node20" class="node">
+<title>R_AccountManager</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="1216.96,-759.37 1157.49,-734.17 1216.96,-708.97 1276.42,-734.17 1216.96,-759.37"/>
+<text xml:space="preserve" text-anchor="middle" x="1216.96" y="-731.47" font-family="Arial" font-size="9.00">Serviced Under</text>
+</g>
+<!-- R_AssociateWriting -->
+<g id="node21" class="node">
+<title>R_AssociateWriting</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="1139.4,-1554.04 1109.67,-1528.84 1139.4,-1503.64 1169.13,-1528.84 1139.4,-1554.04"/>
+<text xml:space="preserve" text-anchor="middle" x="1139.4" y="-1526.14" font-family="Arial" font-size="9.00">Owns</text>
+</g>
+<!-- R_WritingSit -->
+<g id="node22" class="node">
+<title>R_WritingSit</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="1431.62,-1217.08 1380.92,-1191.88 1431.62,-1166.68 1482.32,-1191.88 1431.62,-1217.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1431.62" y="-1189.18" font-family="Arial" font-size="9.00">Has SitCode</text>
+</g>
+<!-- R_ManagerHierarchy -->
+<g id="node23" class="node">
+<title>R_ManagerHierarchy</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="1733.65,-1009.05 1669.98,-983.85 1733.65,-958.65 1797.31,-983.85 1733.65,-1009.05"/>
+<text xml:space="preserve" text-anchor="middle" x="1733.65" y="-981.15" font-family="Arial" font-size="9.00">Reports Through</text>
+</g>
+<!-- R_AssociateRelated -->
+<g id="node24" class="node">
+<title>R_AssociateRelated</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="757.57,-1603.3 711.83,-1578.1 757.57,-1552.9 803.32,-1578.1 757.57,-1603.3"/>
+<text xml:space="preserve" text-anchor="middle" x="757.57" y="-1575.4" font-family="Arial" font-size="9.00">Related To</text>
+</g>
+<!-- R_AccountContract -->
+<g id="node25" class="node">
+<title>R_AccountContract</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="656.46,-551 595.09,-525.8 656.46,-500.6 717.83,-525.8 656.46,-551"/>
+<text xml:space="preserve" text-anchor="middle" x="656.46" y="-523.1" font-family="Arial" font-size="9.00">Associated With</text>
+</g>
+<!-- R_ContractBenefit -->
+<g id="node26" class="node">
+<title>R_ContractBenefit</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="412.73,-543.92 373.47,-518.72 412.73,-493.52 451.99,-518.72 412.73,-543.92"/>
+<text xml:space="preserve" text-anchor="middle" x="412.73" y="-516.02" font-family="Arial" font-size="9.00">Contains</text>
+</g>
+<!-- R_BenefitPremium -->
+<g id="node27" class="node">
+<title>R_BenefitPremium</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="943.71,-330.37 889.97,-305.17 943.71,-279.97 997.45,-305.17 943.71,-330.37"/>
+<text xml:space="preserve" text-anchor="middle" x="943.71" y="-302.47" font-family="Arial" font-size="9.00">Has Premium</text>
+</g>
+<!-- R_PremiumAssignment -->
+<g id="node28" class="node">
+<title>R_PremiumAssignment</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="1472.15,-343.59 1420.69,-318.39 1472.15,-293.19 1523.61,-318.39 1472.15,-343.59"/>
+<text xml:space="preserve" text-anchor="middle" x="1472.15" y="-315.69" font-family="Arial" font-size="9.00">Attributed To</text>
+</g>
+<!-- R_ManagerAssignment -->
+<g id="node29" class="node">
+<title>R_ManagerAssignment</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="1680,-578.08 1625.5,-552.88 1680,-527.68 1734.5,-552.88 1680,-578.08"/>
+<text xml:space="preserve" text-anchor="middle" x="1680" y="-550.18" font-family="Arial" font-size="9.00">Written Under</text>
+</g>
+<!-- R_CustomerRelated -->
+<g id="node30" class="node">
+<title>R_CustomerRelated</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="397.46,-1180.15 351.72,-1154.95 397.46,-1129.75 443.21,-1154.95 397.46,-1180.15"/>
+<text xml:space="preserve" text-anchor="middle" x="397.46" y="-1152.25" font-family="Arial" font-size="9.00">Related To</text>
+</g>
+<!-- R_CustomerContract -->
+<g id="node31" class="node">
+<title>R_CustomerContract</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="348.59,-943.81 295.22,-918.61 348.59,-893.41 401.96,-918.61 348.59,-943.81"/>
+<text xml:space="preserve" text-anchor="middle" x="348.59" y="-915.91" font-family="Arial" font-size="9.00">Holds Role In</text>
+</g>
+<!-- R_CustomerBenefit -->
+<g id="node32" class="node">
+<title>R_CustomerBenefit</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="647.74,-709.95 592.85,-684.75 647.74,-659.55 702.62,-684.75 647.74,-709.95"/>
+<text xml:space="preserve" text-anchor="middle" x="647.74" y="-682.05" font-family="Arial" font-size="9.00">Benefits From</text>
+</g>
+<!-- R_CustomerAssociate -->
+<g id="node33" class="node">
+<title>R_CustomerAssociate</title>
+<polygon fill="#f8fafc" stroke="#344054" stroke-width="1.2" points="718.73,-1399.54 666.13,-1374.34 718.73,-1349.14 771.32,-1374.34 718.73,-1399.54"/>
+<text xml:space="preserve" text-anchor="middle" x="718.73" y="-1371.64" font-family="Arial" font-size="9.00">Inherits From</text>
+</g>
+<!-- A_CompanyCode -->
+<g id="node34" class="node">
+<title>A_CompanyCode</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1025.23" cy="-721.77" rx="53.76" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="995.22" y="-720.07" font-family="Arial" text-decoration="underline" font-size="9.00">CompanyCode</text>
+</g>
+<!-- A_AccountName -->
+<g id="node35" class="node">
+<title>A_AccountName</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="954.8" cy="-575.65" rx="51.28" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="926.54" y="-573.95" font-family="Arial" text-decoration="underline" font-size="9.00">AccountName</text>
+</g>
+<!-- A_LocationAddress -->
+<g id="node36" class="node">
+<title>A_LocationAddress</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1123.78" cy="-622.78" rx="58.72" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="1090.26" y="-621.08" font-family="Arial" text-decoration="underline" font-size="9.00">LocationAddress</text>
+</g>
+<!-- A_AccountID -->
+<g id="node37" class="node">
+<title>A_AccountID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="829.57" cy="-828.6" rx="40.67" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="829.57" y="-825.9" font-family="Arial" font-size="9.00">AccountID</text>
+</g>
+<!-- A_BillingID -->
+<g id="node38" class="node">
+<title>A_BillingID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1263.29" cy="-855.46" rx="57.65" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="1230.52" y="-853.76" font-family="Arial" text-decoration="underline" font-size="9.00">BillingAccountID</text>
+</g>
+<!-- A_BillingAddress -->
+<g id="node39" class="node">
+<title>A_BillingAddress</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1295.7" cy="-1051.31" rx="51.64" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1295.7" y="-1048.61" font-family="Arial" font-size="9.00">BillingAddress</text>
+</g>
+<!-- A_MemberID -->
+<g id="node40" class="node">
+<title>A_MemberID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1017.37" cy="-1270.37" rx="52.69" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="988.11" y="-1268.67" font-family="Arial" text-decoration="underline" font-size="9.00">MembershipID</text>
+</g>
+<!-- A_MemberStart -->
+<g id="node41" class="node">
+<title>A_MemberStart</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="814.95" cy="-1286.75" rx="38.2" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="814.95" y="-1284.05" font-family="Arial" font-size="9.00">StartDate</text>
+</g>
+<!-- A_MemberEnd -->
+<g id="node42" class="node">
+<title>A_MemberEnd</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1055.4" cy="-1162.04" rx="36.08" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1055.4" y="-1159.34" font-family="Arial" font-size="9.00">EndDate</text>
+</g>
+<!-- A_AliasID -->
+<g id="node43" class="node">
+<title>A_AliasID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="888.3" cy="-13.29" rx="31.47" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="874.05" y="-11.59" font-family="Arial" text-decoration="underline" font-size="9.00">AliasID</text>
+</g>
+<!-- A_SourceSystem -->
+<g id="node44" class="node">
+<title>A_SourceSystem</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="837.56" cy="-132.94" rx="52.69" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="837.56" y="-130.24" font-family="Arial" font-size="9.00">SourceSystem</text>
+</g>
+<!-- A_OriginalRecordID -->
+<g id="node45" class="node">
+<title>A_OriginalRecordID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1142.63" cy="-450.37" rx="60.12" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1142.63" y="-447.67" font-family="Arial" font-size="9.00">OriginalRecordID</text>
+</g>
+<!-- A_OriginalData -->
+<g id="node46" class="node">
+<title>A_OriginalData</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1081.66" cy="-67.4" rx="69.68" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1081.66" y="-64.7" font-family="Arial" font-size="9.00">OriginalAccountData</text>
+</g>
+<!-- A_AdminID -->
+<g id="node47" class="node">
+<title>A_AdminID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="466.34" cy="-675.16" rx="35.72" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="449.09" y="-673.46" font-family="Arial" text-decoration="underline" font-size="9.00">AdminID</text>
+</g>
+<!-- A_AdminName -->
+<g id="node48" class="node">
+<title>A_AdminName</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="242.54" cy="-351.09" rx="46.33" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="242.54" y="-348.39" font-family="Arial" font-size="9.00">AdminName</text>
+</g>
+<!-- A_AssociateID -->
+<g id="node49" class="node">
+<title>A_AssociateID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="890.86" cy="-1751.21" rx="45.27" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="866.85" y="-1749.51" font-family="Arial" text-decoration="underline" font-size="9.00">AssociateID</text>
+</g>
+<!-- A_AssociateName -->
+<g id="node50" class="node">
+<title>A_AssociateName</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1056.8" cy="-1705.13" rx="55.88" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1056.8" y="-1702.43" font-family="Arial" font-size="9.00">AssociateName</text>
+</g>
+<!-- A_HomeGeography -->
+<g id="node51" class="node">
+<title>A_HomeGeography</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="971.41" cy="-1417.19" rx="65.07" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="971.41" y="-1414.49" font-family="Arial" font-size="9.00">HomeTerritoryPath</text>
+</g>
+<!-- A_WritingNumber -->
+<g id="node52" class="node">
+<title>A_WritingNumber</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1328.47" cy="-1712.25" rx="60.11" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="1293.97" y="-1710.55" font-family="Arial" text-decoration="underline" font-size="9.00">WritingNumberID</text>
+</g>
+<!-- A_WritingCode -->
+<g id="node53" class="node">
+<title>A_WritingCode</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1374.38" cy="-1310.94" rx="53.75" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1374.38" y="-1308.24" font-family="Arial" font-size="9.00">WritingNumber</text>
+</g>
+<!-- A_LicenseNumber -->
+<g id="node54" class="node">
+<title>A_LicenseNumber</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1199.42" cy="-1333.24" rx="55.88" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1199.42" y="-1330.54" font-family="Arial" font-size="9.00">LicenseNumber</text>
+</g>
+<!-- A_LicenseState -->
+<g id="node55" class="node">
+<title>A_LicenseState</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1690.73" cy="-1675.7" rx="48.11" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1690.73" y="-1673" font-family="Arial" font-size="9.00">LicenseState</text>
+</g>
+<!-- A_LicenseExpiration -->
+<g id="node56" class="node">
+<title>A_LicenseExpiration</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1707.44" cy="-1438.4" rx="60.13" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1707.44" y="-1435.7" font-family="Arial" font-size="9.00">LicenseValidUntil</text>
+</g>
+<!-- A_SitCodeID -->
+<g id="node57" class="node">
+<title>A_SitCodeID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1627.15" cy="-928.81" rx="40.32" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="1606.64" y="-927.11" font-family="Arial" text-decoration="underline" font-size="9.00">SitCodeID</text>
+</g>
+<!-- A_SitCode -->
+<g id="node58" class="node">
+<title>A_SitCode</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1627.43" cy="-790.13" rx="33.95" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1627.43" y="-787.43" font-family="Arial" font-size="9.00">SitCode</text>
+</g>
+<!-- A_OfficialSit -->
+<g id="node59" class="node">
+<title>A_OfficialSit</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1445.45" cy="-1006.34" rx="61.89" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1445.45" y="-1003.64" font-family="Arial" font-size="9.00">IsOfficialSitCode0</text>
+</g>
+<!-- A_SitStart -->
+<g id="node60" class="node">
+<title>A_SitStart</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1378.02" cy="-799.81" rx="38.2" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1378.02" y="-797.11" font-family="Arial" font-size="9.00">StartDate</text>
+</g>
+<!-- A_SitEnd -->
+<g id="node61" class="node">
+<title>A_SitEnd</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1507.13" cy="-674.95" rx="36.08" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1507.13" y="-672.25" font-family="Arial" font-size="9.00">EndDate</text>
+</g>
+<!-- A_ContractNumber -->
+<g id="node62" class="node">
+<title>A_ContractNumber</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="112.41" cy="-810.92" rx="58" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="79.39" y="-809.22" font-family="Arial" text-decoration="underline" font-size="9.00">ContractNumber</text>
+</g>
+<!-- A_IssueDate -->
+<g id="node63" class="node">
+<title>A_IssueDate</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="39.97" cy="-543.83" rx="39.97" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="39.97" y="-541.13" font-family="Arial" font-size="9.00">IssueDate</text>
+</g>
+<!-- A_ContractStatus -->
+<g id="node64" class="node">
+<title>A_ContractStatus</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="206.76" cy="-499.66" rx="53.41" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="206.76" y="-496.96" font-family="Arial" font-size="9.00">ContractStatus</text>
+</g>
+<!-- A_BenefitID -->
+<g id="node65" class="node">
+<title>A_BenefitID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="586.45" cy="-164.95" rx="37.49" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="567.94" y="-163.25" font-family="Arial" text-decoration="underline" font-size="9.00">BenefitID</text>
+</g>
+<!-- A_BenefitType -->
+<g id="node66" class="node">
+<title>A_BenefitType</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="723.58" cy="-209.82" rx="45.27" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="723.58" y="-207.12" font-family="Arial" font-size="9.00">BenefitType</text>
+</g>
+<!-- A_BenefitEffective -->
+<g id="node67" class="node">
+<title>A_BenefitEffective</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="254.58" cy="-105.22" rx="49.16" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="254.58" y="-102.52" font-family="Arial" font-size="9.00">EffectiveDate</text>
+</g>
+<!-- A_PremiumID -->
+<g id="node68" class="node">
+<title>A_PremiumID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1244.87" cy="-56.81" rx="43.14" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="1222.37" y="-55.11" font-family="Arial" text-decoration="underline" font-size="9.00">PremiumID</text>
+</g>
+<!-- A_PremiumAmount -->
+<g id="node69" class="node">
+<title>A_PremiumAmount</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1389.47" cy="-140.77" rx="58.7" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1389.47" y="-138.07" font-family="Arial" font-size="9.00">PremiumAmount</text>
+</g>
+<!-- A_PremiumEffective -->
+<g id="node70" class="node">
+<title>A_PremiumEffective</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1315.05" cy="-373.44" rx="49.16" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1315.05" y="-370.74" font-family="Arial" font-size="9.00">EffectiveDate</text>
+</g>
+<!-- A_AssignmentID -->
+<g id="node71" class="node">
+<title>A_AssignmentID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1843.9" cy="-180.36" rx="50.93" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="1815.89" y="-178.66" font-family="Arial" text-decoration="underline" font-size="9.00">AssignmentID</text>
+</g>
+<!-- A_AssignmentStart -->
+<g id="node72" class="node">
+<title>A_AssignmentStart</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1504.51" cy="-501.62" rx="49.16" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1504.51" y="-498.92" font-family="Arial" font-size="9.00">EffectiveDate</text>
+</g>
+<!-- A_AssignmentEnd -->
+<g id="node73" class="node">
+<title>A_AssignmentEnd</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1593.96" cy="-87.84" rx="36.08" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1593.96" y="-85.14" font-family="Arial" font-size="9.00">EndDate</text>
+</g>
+<!-- A_CustomerID -->
+<g id="node74" class="node">
+<title>A_CustomerID</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="504.59" cy="-914.76" rx="45.26" ry="13.29"/>
+<text xml:space="preserve" text-anchor="start" x="480.59" y="-913.06" font-family="Arial" text-decoration="underline" font-size="9.00">CustomerID</text>
+</g>
+<!-- A_CustomerName -->
+<g id="node75" class="node">
+<title>A_CustomerName</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="724.1" cy="-1049.18" rx="55.87" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="724.1" y="-1046.48" font-family="Arial" font-size="9.00">CustomerName</text>
+</g>
+<!-- A_CustomerType -->
+<g id="node76" class="node">
+<title>A_CustomerType</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="563.26" cy="-1218.27" rx="53.05" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="563.26" y="-1215.57" font-family="Arial" font-size="9.00">CustomerType</text>
+</g>
+<!-- R_BillingPurpose -->
+<g id="node77" class="node">
+<title>R_BillingPurpose</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="994.91" cy="-1041.79" rx="52" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="994.91" y="-1039.09" font-family="Arial" font-size="9.00">BillingPurpose</text>
+</g>
+<!-- R_EmployeeClass -->
+<g id="node78" class="node">
+<title>R_EmployeeClass</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1163.36" cy="-1115.83" rx="55.53" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1163.36" y="-1113.13" font-family="Arial" font-size="9.00">EmployeeClass</text>
+</g>
+<!-- R_AccountType -->
+<g id="node79" class="node">
+<title>R_AccountType</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="799.47" cy="-398.74" rx="48.81" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="799.47" y="-396.04" font-family="Arial" font-size="9.00">RelationType</text>
+</g>
+<!-- R_AdminRole -->
+<g id="node80" class="node">
+<title>R_AdminRole</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="698.44" cy="-910.84" rx="42.44" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="698.44" y="-908.14" font-family="Arial" font-size="9.00">AdminRole</text>
+</g>
+<!-- R_ServiceRole -->
+<g id="node81" class="node">
+<title>R_ServiceRole</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1340.25" cy="-565.86" rx="45.62" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1340.25" y="-563.16" font-family="Arial" font-size="9.00">ServiceRole</text>
+</g>
+<!-- R_HierarchyLevel -->
+<g id="node82" class="node">
+<title>R_HierarchyLevel</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1670.48" cy="-1167.38" rx="44.57" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1670.48" y="-1164.68" font-family="Arial" font-size="9.00">UplineLevel</text>
+</g>
+<!-- R_HierarchyStart -->
+<g id="node83" class="node">
+<title>R_HierarchyStart</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1873.59" cy="-873.74" rx="50.57" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1873.59" y="-871.04" font-family="Arial" font-size="9.00">EffectiveFrom</text>
+</g>
+<!-- R_HierarchyEnd -->
+<g id="node84" class="node">
+<title>R_HierarchyEnd</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1890.84" cy="-1190.94" rx="43.15" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1890.84" y="-1188.24" font-family="Arial" font-size="9.00">EffectiveTo</text>
+</g>
+<!-- R_AssociateType -->
+<g id="node85" class="node">
+<title>R_AssociateType</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="522.22" cy="-1742.01" rx="48.81" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="522.22" y="-1739.31" font-family="Arial" font-size="9.00">RelationType</text>
+</g>
+<!-- R_AccountContractStart -->
+<g id="node86" class="node">
+<title>R_AccountContractStart</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="526.94" cy="-425.15" rx="38.2" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="526.94" y="-422.45" font-family="Arial" font-size="9.00">StartDate</text>
+</g>
+<!-- R_AccountContractEnd -->
+<g id="node87" class="node">
+<title>R_AccountContractEnd</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="507.32" cy="-773.36" rx="36.08" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="507.32" y="-770.66" font-family="Arial" font-size="9.00">EndDate</text>
+</g>
+<!-- R_CustomerRelationType -->
+<g id="node88" class="node">
+<title>R_CustomerRelationType</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="187.93" cy="-1508.67" rx="48.81" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="187.93" y="-1505.97" font-family="Arial" font-size="9.00">RelationType</text>
+</g>
+<!-- R_ContractRole -->
+<g id="node89" class="node">
+<title>R_ContractRole</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="285.91" cy="-1076.48" rx="38.55" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="285.91" y="-1073.78" font-family="Arial" font-size="9.00">RoleType</text>
+</g>
+<!-- R_ContractRoleStart -->
+<g id="node90" class="node">
+<title>R_ContractRoleStart</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="42.91" cy="-1235.7" rx="38.2" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="42.91" y="-1233" font-family="Arial" font-size="9.00">StartDate</text>
+</g>
+<!-- R_ContractRoleEnd -->
+<g id="node91" class="node">
+<title>R_ContractRoleEnd</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="191.86" cy="-933.5" rx="36.08" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="191.86" y="-930.8" font-family="Arial" font-size="9.00">EndDate</text>
+</g>
+<!-- R_BeneficiaryRole -->
+<g id="node92" class="node">
+<title>R_BeneficiaryRole</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="648.56" cy="-816.19" rx="55.88" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="648.56" y="-813.49" font-family="Arial" font-size="9.00">BeneficiaryRole</text>
+</g>
+<!-- R_BenefitShare -->
+<g id="node93" class="node">
+<title>R_BenefitShare</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="785.53" cy="-572.51" rx="48.11" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="785.53" y="-569.81" font-family="Arial" font-size="9.00">BenefitShare</text>
+</g>
+<!-- R_InheritanceShare -->
+<g id="node94" class="node">
+<title>R_InheritanceShare</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="609.72" cy="-1508.05" rx="59.78" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="609.72" y="-1505.35" font-family="Arial" font-size="9.00">InheritanceShare</text>
+</g>
+<!-- R_InheritanceEffective -->
+<g id="node95" class="node">
+<title>R_InheritanceEffective</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="411.39" cy="-1517.68" rx="49.16" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="411.39" y="-1514.98" font-family="Arial" font-size="9.00">EffectiveDate</text>
+</g>
+<!-- R_WritingRole -->
+<g id="node96" class="node">
+<title>R_WritingRole</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1815.75" cy="-459.81" rx="44.2" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1815.75" y="-457.11" font-family="Arial" font-size="9.00">WritingRole</text>
+</g>
+<!-- R_CommissionBasis -->
+<g id="node97" class="node">
+<title>R_CommissionBasis</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1923.13" cy="-609.81" rx="68.96" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1923.13" y="-607.11" font-family="Arial" font-size="9.00">CommissionSitCode</text>
+</g>
+<!-- R_ProductionGeo -->
+<g id="node98" class="node">
+<title>R_ProductionGeo</title>
+<ellipse fill="white" stroke="#344054" stroke-width="1.2" cx="1751.21" cy="-697.16" rx="66.86" ry="13.29"/>
+<text xml:space="preserve" text-anchor="middle" x="1751.21" y="-694.46" font-family="Arial" font-size="9.00">ProductionGeoPath</text>
+</g>
+</g>
+</svg>

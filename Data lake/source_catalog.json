@@ -1,0 +1,44 @@
+
+{
+  "project": "Database Systems Project Part 2",
+  "data_lake": "Insurance Chronic Disease Data Lake",
+  "datasets": [
+    {
+      "name": "CDC PLACES",
+      "file": "cdc_places_2025.csv",
+      "source": "https://data.cdc.gov/d/i46a-9kgh",
+      "release_year": 2025,
+      "format": "CSV",
+      "records": 3143,
+      "columns": 167,
+      "geography": "County",
+      "geographic_key": "CountyFIPS",
+      "purpose": "Chronic disease prevalence and health indicators"
+    },
+    {
+      "name": "CDC BRFSS",
+      "file": "cdc_brfss_2023.csv",
+      "source": "https://data.cdc.gov/d/dttw-5yxu",
+      "data_year": 2023,
+      "format": "CSV",
+      "records": 5000,
+      "columns": 27,
+      "geography": "State",
+      "geographic_key": "locationabbr",
+      "coverage": "Sample containing AK and AL",
+      "purpose": "Health behaviors and chronic disease risk factors"
+    },
+    {
+      "name": "CDC Social Vulnerability Index",
+      "file": "cdc_svi_2022.csv",
+      "source": "https://www.atsdr.cdc.gov/place-health/php/svi/",
+      "data_year": 2022,
+      "format": "CSV",
+      "records": 3144,
+      "columns": 158,
+      "geography": "County",
+      "geographic_key": "FIPS",
+      "purpose": "Social vulnerability and environmental risk factors"
+    }
+  ]
+}
